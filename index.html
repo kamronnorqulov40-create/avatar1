@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>sensorka</title>
+  <style>
+    
+
+    * {
+      margin: 10PX;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #30567c;
+      color: #120e49;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .dashboard {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: rgb(11, 105, 105);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .header {
+      background: var(--primary);
+      color: rgb(206, 236, 36);
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: bold;
+    }
+
+    .nav-links a {
+      color: rgb(28, 9, 31);
+      text-decoration: none;
+      margin-left: 20px;
+      transition: opacity 0.2s;
+    }
+
+    .nav-links a:hover {
+      opacity: 0.8;
+    }
+
+    .profile-section {
+      text-align: center;
+      padding: 30px 20px;
+      background: #f8f9fa;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 0 auto 15px;
+      border: 3px solid var(--primary);
+    }
+
+    .name {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .status {
+      color: #6c757d;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .edit-btn {
+      background: var(--secondary);
+      color: rgb(102, 19, 19);
+      border: none;
+      padding: 8px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .edit-btn:hover {
+      background: #218838;
+    }
+
+    .section-title {
+      font-size: 20px;
+      margin: 30px 20px 15px;
+      color: var(--dark);
+      font-weight: 600;
+    }
+
+    .courses-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 0 20px 20px;
+    }
+
+    .course-card {
+      flex: 1 1 300px;
+      padding: 20px;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      transition: transform 0.2s, box-shadow 0.2s;
+      border-left: 5px solid transparent;
+    }
+
+    .course-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .course-card.blue {
+      border-left-color: #0d6efd;
+      background: #e7f1ff;
+    }
+
+    .course-card.orange {
+      border-left-color: #ffc107;
+      background: #fff3cd;
+    }
+
+    .course-card.yellow {
+      border-left-color: #ffc107;
+      background: #fff3cd;
+    }
+
+    .course-title {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .course-desc {
+      color: #6c757d;
+      font-size: 14px;
+      margin-bottom: 15px;
+      line-height: 1.4;
+    }
+
+    .enroll-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 6px 15px;
+      border-radius: 5px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .enroll-btn:hover {
+      background: #152e54;
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      padding: 20px;
+      background: #f8f9fa;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 500;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+
+.submit-btn {
+      grid-column: span 2;
+      background: var(--primary);
+      color: rgb(100, 40, 40);
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: #152e54;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="dashboard">
+  
+    <div class="header">
+      <span>mening lichkam</span>
+      <div class="nav-links">
+        <a href="#">Bosh sahifa</a>
+        <a href="#">Kurslar</a>
+        <a href="#">Aloqa</a>
+      </div>
+    </div>
+
+
+    <div class="profile-section">
+      <img src="maxresdefault.jpg" alt="Avatar" class="avatar">
+      <div class="name">Narkulov Kamronbek</div>
+      <div class="status">men sensorkada oqiman</div>
+      <button class="edit-btn">kamron_wan</button>
+    </div>
+
+
+    <div class="section-title">Kurslarim</div>
+    <div class="courses-container">
+      <div class="course-card blue">
+        <div class="course-title">aydi</div>
+        <div class="course-desc">kursda dasturlash</div>
+        <button class="enroll-btn">Batafsil</button>
+      </div>
+      <div class="course-card orange">
+        <div class="course-title">matemateka</div>
+        <div class="course-desc">kasrlar</div>
+        <button class="enroll-btn">Batafsil</button>
+      </div>
+      <div class="course-card yellow">
+        <div class="course-title">sensorka kurslar </div>
+        <div class="course-desc">unda dasturlash</div>
+      </div>
+    </div>
+
+
+    <div class="section-title">Aloqa</div>
+    <div class="contact-form">
+      <div class="form-group">
+        <label for="name">Ismingiz</label>
+        <input type="text" id="name" class="form-control" placeholder="Ismingiz">
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" class="form-control" placeholder="Email">
+      </div>
+      <div class="form-group">
+        <label for="message">Xabaringiz</label>
+        <textarea id="message" class="form-control" rows="5" placeholder="Xabaringiz"></textarea>
+      </div>
+      <button class="submit-btn">Yuborish</button>
+    </div>
+  </div>
+</body>
+</html>
